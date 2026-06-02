@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+chromadb
+python-dotenv
+tiktoken
+cerebras-cloud-sdk
+sentence-transformers
+yt-dlp
+youtube-transcript-api
+faster-whisper
+requests
+playwright
