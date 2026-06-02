@@ -163,12 +163,3 @@ Chroma is fine for a demo and small internal tools. At higher concurrency or mul
 6. Ask a follow-up question to demonstrate memory.
 7. Explain the Instagram limitations and the scale/cost strategy above.
 
-## Submission Format
-
-Project URL:
-
-Project Description:
-
-Loom URL:
-
-Github repo:
