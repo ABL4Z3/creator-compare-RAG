@@ -153,13 +153,5 @@ The lowest-cost high-quality path:
 
 Chroma is fine for a demo and small internal tools. At higher concurrency or multi-tenant scale, I would move to Qdrant or pgvector with durable per-creator namespaces and explicit retention rules.
 
-## Loom Demo Checklist
 
-1. Start backend and frontend from a clean terminal.
-2. Paste one real YouTube URL and one public Instagram Reel URL.
-3. Show the side-by-side metadata cards and engagement rates.
-4. Ask the five assignment prompts.
-5. Open the citation section and point to video/chunk references.
-6. Ask a follow-up question to demonstrate memory.
-7. Explain the Instagram limitations and the scale/cost strategy above.
 
